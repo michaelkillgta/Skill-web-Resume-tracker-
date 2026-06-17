@@ -1,0 +1,7 @@
+{
+  "total_scanned": 100000,
+  "verified": 58735,
+  "honeypots_removed": 38199,
+  "consulting_removed": 3072,
+  "fake_removed": 41271
+}

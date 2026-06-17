@@ -1,0 +1,23 @@
+Source notes for Redrob hackathon PPT
+
+User-provided template:
+- Idea Submission Template _ Redrob.pptx
+- Used as the visual source template. Preserved the 11-slide structure, full-slide background images, title positions, body positions, and Redrob/IH2S chrome.
+
+Project sources:
+- README.md: organizer replication command, constraints, technical overview, Future Work note.
+- submission_metadata.yaml: team name, team lead, repository link, compute/declaration details, methodology summary.
+- run_challenge.py: two-stage ranking pipeline, top-2,000 keyword heap, deterministic sort.
+- src/ranker.py: honeypot checks, consulting-only filter, technical fit scoring, behavioral multiplier, reasoning generation.
+- verify_submission_full.py: end-to-end verification, determinism check, CSV validation, top-100 audit.
+- src/submission_audit.py: honeypot/consulting audit against source candidate profiles.
+- data/challenge_stats.json: latest saved run stats: 100000 scanned, 780 honeypots excluded, 50 consulting profiles excluded, 9.32s elapsed.
+- app/page.js: Hackathon Arena, audit metrics, NDCG@10 callout, top-10 row highlighting, pipeline stepper.
+
+Design approach:
+- Upgraded the middle slides from prompt-style body text into scan-friendly cards, KPI bands, workflow tiles, and architecture boxes while preserving the Redrob template chrome and title placements.
+
+Intentional deviations:
+- Slide 7 in the template had only a title and background, so editable architecture boxes were added in the open content area.
+- Slide 11 had no editable text and already contains the template's visual closing artwork, so it was preserved without extra overlay text.
+- Runtime wording uses the latest saved local stats from data/challenge_stats.json rather than a faster conversational estimate.

@@ -1,0 +1,66 @@
+# Redrob Hackathon — Submission Metadata
+# Registered submission specs mirroring portal upload form metadata.
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Team Antigravity"
+
+primary_contact:
+  name: "Michael GTA"
+  email: "michaelkillgta@gmail.com"
+  phone: "+91-9999999999"
+
+team_members:
+  - name: "Michael GTA"
+    email: "michaelkillgta@gmail.com"
+    role: "Team Lead & ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/rentk/semantic-job-tracker"
+sandbox_link: "https://github.com/rentk/semantic-job-tracker"
+
+reproduce_command: "python run_challenge.py --candidates ./challenge_assets/candidates.jsonl --out ./data/challenge_submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Windows PC"
+  cpu_cores: 16
+  ram_gb: 16
+  python_version: "3.14.3"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+  - "Cursor"
+  - "Antigravity AI Agent"
+
+ai_usage_summary: |
+  Used Antigravity AI (Claude 3.5 Sonnet developer agent) to design, implement, and refactor the two-stage candidate ranking and honeypot filtering pipeline. No candidate data was sent to hosted APIs.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Two-stage streaming pipeline: Stage 1 uses a fast keyword/TF-IDF frequency scan to select the top 2,000 candidates in under 3 seconds. Stage 2 executes deep Python validations to filter honeypots (experience/title mismatches, impossible skill durations, invalid notice periods, company founding anomalies) and IT services service-only backgrounds, scoring the remaining candidates on technical capability and platform behavioral engagement. Equal scores are tie-broken alphabetically by candidate_id.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

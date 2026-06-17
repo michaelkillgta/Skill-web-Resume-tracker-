@@ -1,0 +1,216 @@
+{"kind":"layout","layoutId":"/ppt/slideMasters/slideMaster1.xml","name":"simple-light-2","type":"master","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout1.xml","name":"TITLE","type":"title","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout2.xml","name":"SECTION_HEADER","type":"secHead","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout3.xml","name":"TITLE_AND_BODY","type":"tx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout4.xml","name":"TITLE_AND_TWO_COLUMNS","type":"twoColTx","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout5.xml","name":"TITLE_ONLY","type":"titleOnly","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout6.xml","name":"ONE_COLUMN_TEXT","placeholders":[{"name":"title","type":"title"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout7.xml","name":"MAIN_POINT","placeholders":[{"name":"title","type":"title"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout8.xml","name":"SECTION_TITLE_AND_DESCRIPTION","placeholders":[{"name":"title","type":"title"},{"name":"subtitle","type":"subtitle"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout9.xml","name":"CAPTION_ONLY","placeholders":[{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout10.xml","name":"BIG_NUMBER","placeholders":[{"name":"title","type":"title","textPreview":"xx%"},{"name":"body","type":"body"},{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"layout","layoutId":"/ppt/slideLayouts/slideLayout11.xml","name":"BLANK","type":"blank","placeholders":[{"name":"slideNumber","type":"slideNumber","textPreview":"‹#›"}]}
+{"kind":"slide","id":"sl/2x4nap4r","slide":1,"title":"Team Name : Team Antigravity","textShapes":3}
+{"kind":"textbox","id":"sh/idonyd0z","slide":1,"name":"Google Shape;55;p13","text":"Team Name : Team Antigravity","textPreview":"Team Name : Team Antigravity","textChars":28,"textLines":1,"bbox":[32.72,321.79,894.55,46.58]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":1,"name":"Google Shape;56;p13","text":"Problem Statement : Redrob Candidate Discovery Ranker for Senior AI Engineer (Founding Team)","textPreview":"Problem Statement : Redrob Candidate Discovery Ranker for Senior AI Engineer (Founding Team)","textChars":92,"textLines":1,"bbox":[32.72,411.15,894.55,42.9]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":1,"name":"Google Shape;57;p13","text":"Team Leader Name : Michael GTA","textPreview":"Team Leader Name : Michael GTA","textChars":30,"textLines":1,"bbox":[32.72,364.57,894.55,46.58]}
+{"kind":"image","id":"im/4vmtwra5","slide":1,"name":"Google Shape;54;p13","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/2x4nap4r","slide":1,"text":""}
+{"kind":"slide","id":"sl/pg3ex0nu","slide":2,"title":"Solution Overview","textShapes":8}
+{"kind":"textbox","id":"sh/6hcrmhk3","slide":2,"name":"Google Shape;63;p14","text":"Solution Overview","textPreview":"Solution Overview","textChars":17,"textLines":1,"bbox":[50.45,85.31,252.28,48.91]}
+{"kind":"textbox","id":"sh/dg7adsji","slide":2,"name":"Google Shape;64;p14","text":"Recruiter-grade candidate ranking built for reproducibility, speed, and trap resistance.","textPreview":"Recruiter-grade candidate ranking built for reproducibility, speed, and trap resistance.","textChars":88,"textLines":1,"bbox":[39.43,134.23,894.55,341.92]}
+{"kind":"shape","id":"sh/vahoza1g","slide":2,"name":"s2-card1-panel","bbox":[54,186,260,168]}
+{"kind":"shape","id":"sh/6tovahoz","slide":2,"name":"s2-card1-accent","bbox":[70,200,48,6]}
+{"kind":"textbox","id":"sh/dsji5sne","slide":2,"name":"s2-card1-title","text":"Offline & deterministic","textPreview":"Offline & deterministic","textChars":23,"textLines":1,"bbox":[70,214,228,28]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":2,"name":"s2-card1-body","text":"No network calls during ranking. CPU-only execution and candidate_id tie-breaks make reruns stable.","textPreview":"No network calls during ranking. CPU-only execution and candidate_id tie-breaks make reruns stable.","textChars":99,"textLines":1,"bbox":[70,248,228,92]}
+{"kind":"shape","id":"sh/y1kre1w7","slide":2,"name":"s2-card2-panel","bbox":[350,186,260,168]}
+{"kind":"shape","id":"sh/rmhk3q5o","slide":2,"name":"s2-card2-accent","bbox":[366,200,48,6]}
+{"kind":"textbox","id":"sh/g7adsji5","slide":2,"name":"s2-card2-title","text":"Two-stage ranker","textPreview":"Two-stage ranker","textChars":16,"textLines":1,"bbox":[366,214,228,28]}
+{"kind":"textbox","id":"sh/9s36hcrm","slide":2,"name":"s2-card2-body","text":"Stage 1 protects speed with a top-2,000 heap. Stage 2 protects quality with deeper validation and scoring.","textPreview":"Stage 1 protects speed with a top-2,000 heap. Stage 2 protects quality with deeper validation and scoring.","textChars":106,"textLines":1,"bbox":[366,248,228,92]}
+{"kind":"shape","id":"sh/yd0z6103","slide":2,"name":"s2-card3-panel","bbox":[646,186,260,168]}
+{"kind":"shape","id":"sh/rytsvu9k","slide":2,"name":"s2-card3-accent","bbox":[662,200,48,6]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":2,"name":"s2-card3-title","text":"Submission-ready proof","textPreview":"Submission-ready proof","textChars":22,"textLines":1,"bbox":[662,214,228,28]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":2,"name":"s2-card3-body","text":"CSV export, validator, top-100 audit, Docker path, and Arena demo support organizer review.","textPreview":"CSV export, validator, top-100 audit, Docker path, and Arena demo support organizer review.","textChars":91,"textLines":1,"bbox":[662,248,228,92]}
+{"kind":"image","id":"im/bi9s36hc","slide":2,"name":"Google Shape;62;p14","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/pg3ex0nu","slide":2,"text":""}
+{"kind":"slide","id":"sl/s72x4nap","slide":3,"title":"JD Understanding & Candidate Evaluation","textShapes":10}
+{"kind":"textbox","id":"sh/1032lszq","slide":3,"name":"Google Shape;70;p15","text":"JD Understanding & Candidate Evaluation","textPreview":"JD Understanding & Candidate Evaluation","textChars":39,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"textbox","id":"sh/cfa9w3m9","slide":3,"name":"Google Shape;71;p15","text":"We score beyond keywords by turning the JD into evidence, constraints, and risk filters.","textPreview":"We score beyond keywords by turning the JD into evidence, constraints, and risk filters.","textChars":88,"textLines":1,"bbox":[39.43,134.23,894.55,335.84]}
+{"kind":"shape","id":"sh/u9knih4b","slide":3,"name":"s3-card1-panel","bbox":[54,188,410,112]}
+{"kind":"shape","id":"sh/1orytsvu","slide":3,"name":"s3-card1-accent","bbox":[70,202,48,6]}
+{"kind":"textbox","id":"sh/c7u54zid","slide":3,"name":"s3-card1-title","text":"Must-have evidence","textPreview":"Must-have evidence","textChars":18,"textLines":1,"bbox":[70,216,378,28]}
+{"kind":"textbox","id":"sh/jm1cfa9w","slide":3,"name":"s3-card1-body","text":"Vector search, embeddings, RAG, ranking evals, production ML, Python/FastAPI.","textPreview":"Vector search, embeddings, RAG, ranking evals, production ML, Python/FastAPI.","textChars":77,"textLines":1,"bbox":[70,250,378,36]}
+{"kind":"shape","id":"sh/u18jqh0f","slide":3,"name":"s3-card2-panel","bbox":[496,188,410,112]}
+{"kind":"shape","id":"sh/5gbq1ory","slide":3,"name":"s3-card2-accent","bbox":[512,202,48,6]}
+{"kind":"textbox","id":"sh/cvixczed","slide":3,"name":"s3-card2-title","text":"Behavioral fit","textPreview":"Behavioral fit","textChars":14,"textLines":1,"bbox":[512,216,378,28]}
+{"kind":"textbox","id":"sh/wval87ed","slide":3,"name":"s3-card2-body","text":"Notice period, recruiter response rate, profile activity, verification, and relocation readiness.","textPreview":"Notice period, recruiter response rate, profile activity, verification, and relocation readiness.","textChars":97,"textLines":1,"bbox":[512,250,378,36]}
+{"kind":"shape","id":"sh/pg3ex0nu","slide":3,"name":"s3-card3-panel","bbox":[54,320,410,112]}
+{"kind":"shape","id":"sh/epkzupwb","slide":3,"name":"s3-card3-accent","bbox":[70,334,48,6]}
+{"kind":"textbox","id":"sh/7adsji5s","slide":3,"name":"s3-card3-title","text":"Profile proof over keywords","textPreview":"Profile proof over keywords","textChars":27,"textLines":1,"bbox":[70,348,378,28]}
+{"kind":"textbox","id":"sh/w7mp0bi9","slide":3,"name":"s3-card3-body","text":"Career history, skill duration, job descriptions, and product-company evidence matter more than buzzwords.","textPreview":"Career history, skill duration, job descriptions, and product-company evidence matter more than buzzwords.","textChars":106,"textLines":1,"bbox":[70,382,378,36]}
+{"kind":"shape","id":"sh/psfil0rq","slide":3,"name":"s3-card4-panel","bbox":[496,320,410,112]}
+{"kind":"shape","id":"sh/e1w7mp0b","slide":3,"name":"s3-card4-accent","bbox":[512,334,48,6]}
+{"kind":"textbox","id":"sh/7mp0bi9s","slide":3,"name":"s3-card4-title","text":"Hard exclusions","textPreview":"Hard exclusions","textChars":15,"textLines":1,"bbox":[512,348,378,28]}
+{"kind":"textbox","id":"sh/wfyxobm5","slide":3,"name":"s3-card4-body","text":"Consulting-only templates, research-only drift, LangChain-only profiles, and impossible resume claims.","textPreview":"Consulting-only templates, research-only drift, LangChain-only profiles, and impossible resume claims.","textChars":102,"textLines":1,"bbox":[512,382,378,36]}
+{"kind":"image","id":"im/cvixczed","slide":3,"name":"Google Shape;69;p15","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/s72x4nap","slide":3,"text":""}
+{"kind":"slide","id":"sl/val87ed8","slide":4,"title":"Ranking Methodology","textShapes":8}
+{"kind":"textbox","id":"sh/87ed8bat","slide":4,"name":"Google Shape;77;p16","text":"Ranking Methodology","textPreview":"Ranking Methodology","textChars":19,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"textbox","id":"sh/fyxobm58","slide":4,"name":"Google Shape;78;p16","text":"The methodology keeps recall high up front and precision high at the final rank stage.","textPreview":"The methodology keeps recall high up front and precision high at the final rank stage.","textChars":86,"textLines":1,"bbox":[39.43,134.23,894.55,335.84]}
+{"kind":"shape","id":"sh/a9w3m94f","slide":4,"name":"s4-stage1-panel","bbox":[56,192,402,184]}
+{"kind":"shape","id":"sh/zupwb2hw","slide":4,"name":"s4-stage1-accent","bbox":[72,206,48,6]}
+{"kind":"textbox","id":"sh/sfil0rqd","slide":4,"name":"s4-stage1-title","text":"Stage 1: High-recall pruning","textPreview":"Stage 1: High-recall pruning","textChars":28,"textLines":1,"bbox":[72,220,370,28]}
+{"kind":"textbox","id":"sh/h0fepkzu","slide":4,"name":"s4-stage1-body","text":"Streams 100k JSONL without loading the full pool into RAM.\nWeighted search / AI keywords keep the strongest 2,000 candidates for deeper review.","textPreview":"Streams 100k JSONL without loading the full pool into RAM. | Weighted search / AI keywords keep the strongest 2,000 candidates for deeper...","textChars":143,"textLines":2,"bbox":[72,254,370,108]}
+{"kind":"shape","id":"sh/al87ed8b","slide":4,"name":"s4-stage2-panel","bbox":[500,192,402,184]}
+{"kind":"shape","id":"sh/z61032ls","slide":4,"name":"s4-stage2-accent","bbox":[516,206,48,6]}
+{"kind":"textbox","id":"sh/orytsvu9","slide":4,"name":"s4-stage2-title","text":"Stage 2: Precision ranking","textPreview":"Stage 2: Precision ranking","textChars":26,"textLines":1,"bbox":[516,220,370,28]}
+{"kind":"textbox","id":"sh/hcrmhk3q","slide":4,"name":"s4-stage2-body","text":"Removes honeypots and consulting-only profiles, then scores technical fit, production evidence, and behavioral readiness.","textPreview":"Removes honeypots and consulting-only profiles, then scores technical fit, production evidence, and behavioral readiness.","textChars":121,"textLines":1,"bbox":[516,254,370,108]}
+{"kind":"shape","id":"sh/6xkf6dcb","slide":4,"name":"s4-stage3-panel","bbox":[198,392,560,74]}
+{"kind":"shape","id":"sh/zed8v6ps","slide":4,"name":"s4-stage3-accent","bbox":[214,406,48,6]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":4,"name":"s4-stage3-title","text":"Final ordering","textPreview":"Final ordering","textChars":14,"textLines":1,"bbox":[214,420,528,28]}
+{"kind":"textbox","id":"sh/wval87ed","slide":4,"name":"s4-stage3-body","text":"Sort by final score descending, then candidate_id ascending for deterministic submission output.","textPreview":"Sort by final score descending, then candidate_id ascending for deterministic submission output.","textChars":96,"textLines":1,"bbox":[214,454,528,-2]}
+{"kind":"image","id":"im/hk3q5o7q","slide":4,"name":"Google Shape;76;p16","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/val87ed8","slide":4,"text":""}
+{"kind":"slide","id":"sl/mlkjm1cf","slide":5,"title":"Explainability & Data Validation","textShapes":9}
+{"kind":"textbox","id":"sh/crmhk3q5","slide":5,"name":"Google Shape;84;p17","text":"Explainability & Data Validation","textPreview":"Explainability & Data Validation","textChars":32,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"textbox","id":"sh/1cfa9w3m","slide":5,"name":"Google Shape;85;p17","text":"Every ranked output is explainable, auditable, and hostile to fabricated profiles.","textPreview":"Every ranked output is explainable, auditable, and hostile to fabricated profiles.","textChars":82,"textLines":1,"bbox":[39.43,134.23,894.55,335.84]}
+{"kind":"shape","id":"sh/j6tovaho","slide":5,"name":"s5-card1-panel","bbox":[54,192,270,176]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":5,"name":"s5-card1-accent","bbox":[70,206,48,6]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":5,"name":"s5-card1-title","text":"Explainable reasoning","textPreview":"Explainable reasoning","textChars":21,"textLines":1,"bbox":[70,220,238,28]}
+{"kind":"textbox","id":"sh/7qpg3ex0","slide":5,"name":"s5-card1-body","text":"Top-10 reasoning cites real profile fields such as title, years, skills, company history, and location.","textPreview":"Top-10 reasoning cites real profile fields such as title, years, skills, company history, and location.","textChars":103,"textLines":1,"bbox":[70,254,238,100]}
+{"kind":"shape","id":"sh/i5sneloj","slide":5,"name":"s5-card2-panel","bbox":[345,192,270,176]}
+{"kind":"shape","id":"sh/pwb2hwfy","slide":5,"name":"s5-card2-accent","bbox":[361,206,48,6]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":5,"name":"s5-card2-title","text":"Validation rules","textPreview":"Validation rules","textChars":16,"textLines":1,"bbox":[361,220,238,28]}
+{"kind":"textbox","id":"sh/7y1kre1w","slide":5,"name":"s5-card2-body","text":"Flags experience-title mismatch, invalid notice/salary, impossible skill duration, keyword stuffing, and time travel anomalies.","textPreview":"Flags experience-title mismatch, invalid notice/salary, impossible skill duration, keyword stuffing, and time travel anomalies.","textChars":127,"textLines":1,"bbox":[361,254,238,100]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":5,"name":"s5-card3-panel","bbox":[636,192,270,176]}
+{"kind":"shape","id":"sh/p4r65wju","slide":5,"name":"s5-card3-accent","bbox":[652,206,48,6]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":5,"name":"s5-card3-title","text":"Audit proof","textPreview":"Audit proof","textChars":11,"textLines":1,"bbox":[652,220,238,28]}
+{"kind":"textbox","id":"sh/72x4nap4","slide":5,"name":"s5-card3-body","text":"verify_submission_full.py rechecks top-100 IDs against source profiles and supports repeat-run determinism checks.","textPreview":"verify_submission_full.py rechecks top-100 IDs against source profiles and supports repeat-run determinism checks.","textChars":114,"textLines":1,"bbox":[652,254,238,100]}
+{"kind":"textbox","id":"sh/ih4byhgn","slide":5,"name":"s5-footer","text":"Result: the deck can claim both ranking quality and ranking trustworthiness.","textPreview":"Result: the deck can claim both ranking quality and ranking trustworthiness.","textChars":76,"textLines":1,"bbox":[58,404,848,24]}
+{"kind":"image","id":"im/hoza1gvy","slide":5,"name":"Google Shape;83;p17","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/mlkjm1cf","slide":5,"text":""}
+{"kind":"slide","id":"sl/58z25kb6","slide":6,"title":"End-to-End Workflow","textShapes":14}
+{"kind":"textbox","id":"sh/032lszqt","slide":6,"name":"Google Shape;91;p18","text":"End-to-End Workflow","textPreview":"End-to-End Workflow","textChars":19,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"textbox","id":"sh/bi9s36hc","slide":6,"name":"Google Shape;92;p18","text":"From JD to CSV, the system is designed to be easy for both recruiters and organizers to verify.","textPreview":"From JD to CSV, the system is designed to be easy for both recruiters and organizers to verify.","textChars":95,"textLines":1,"bbox":[39.43,134.23,894.55,335.84]}
+{"kind":"shape","id":"sh/p0bi9s36","slide":6,"name":"s6-step1-panel","bbox":[54,182,262,98]}
+{"kind":"shape","id":"sh/0fepkzup","slide":6,"name":"s6-step1-accent","bbox":[70,196,48,6]}
+{"kind":"textbox","id":"sh/bulwval8","slide":6,"name":"s6-step1-title","text":"1. Parse JD","textPreview":"1. Parse JD","textChars":11,"textLines":1,"bbox":[70,210,230,28]}
+{"kind":"textbox","id":"sh/i9s36hcr","slide":6,"name":"s6-step1-body","text":"Extract target skills, evidence, geography, and exclusion rules.","textPreview":"Extract target skills, evidence, geography, and exclusion rules.","textChars":64,"textLines":1,"bbox":[70,244,230,22]}
+{"kind":"shape","id":"sh/t47y1kre","slide":6,"name":"s6-step2-panel","bbox":[344,182,262,98]}
+{"kind":"shape","id":"sh/0je9cvix","slide":6,"name":"s6-step2-accent","bbox":[360,196,48,6]}
+{"kind":"textbox","id":"sh/pwb2hwfy","slide":6,"name":"s6-step2-title","text":"2. Scan pool","textPreview":"2. Scan pool","textChars":12,"textLines":1,"bbox":[360,210,230,28]}
+{"kind":"textbox","id":"sh/0bi9s36h","slide":6,"name":"s6-step2-body","text":"Stream candidates.jsonl and retain the top 2,000 by weighted keywords.","textPreview":"Stream candidates.jsonl and retain the top 2,000 by weighted keywords.","textChars":70,"textLines":1,"bbox":[360,244,230,22]}
+{"kind":"shape","id":"sh/7qpg3ex0","slide":6,"name":"s6-step3-panel","bbox":[634,182,262,98]}
+{"kind":"shape","id":"sh/i5sneloj","slide":6,"name":"s6-step3-accent","bbox":[650,196,48,6]}
+{"kind":"textbox","id":"sh/p4r65wju","slide":6,"name":"s6-step3-title","text":"3. Validate","textPreview":"3. Validate","textChars":11,"textLines":1,"bbox":[650,210,230,28]}
+{"kind":"textbox","id":"sh/wjudg7ad","slide":6,"name":"s6-step3-body","text":"Remove honeypots and consulting-only resumes before final scoring.","textPreview":"Remove honeypots and consulting-only resumes before final scoring.","textChars":66,"textLines":1,"bbox":[650,244,230,22]}
+{"kind":"shape","id":"sh/7y1kre1w","slide":6,"name":"s6-step4-panel","bbox":[54,302,262,98]}
+{"kind":"shape","id":"sh/ed8v6psf","slide":6,"name":"s6-step4-accent","bbox":[70,316,48,6]}
+{"kind":"textbox","id":"sh/p8nqxs72","slide":6,"name":"s6-step4-title","text":"4. Score","textPreview":"4. Score","textChars":8,"textLines":1,"bbox":[70,330,230,28]}
+{"kind":"textbox","id":"sh/0nuxc3yl","slide":6,"name":"s6-step4-body","text":"Blend technical fit, product evidence, and behavioral readiness.","textPreview":"Blend technical fit, product evidence, and behavioral readiness.","textChars":64,"textLines":1,"bbox":[70,364,230,22]}
+{"kind":"shape","id":"sh/q5o7qpg3","slide":6,"name":"s6-step5-panel","bbox":[344,302,262,98]}
+{"kind":"shape","id":"sh/jqh0fepk","slide":6,"name":"s6-step5-accent","bbox":[360,316,48,6]}
+{"kind":"textbox","id":"sh/8bat47y1","slide":6,"name":"s6-step5-title","text":"5. Verify","textPreview":"5. Verify","textChars":9,"textLines":1,"bbox":[360,330,230,28]}
+{"kind":"textbox","id":"sh/1w7mp0bi","slide":6,"name":"s6-step5-body","text":"Validate CSV shape, top-100 quality, and repeat-run determinism.","textPreview":"Validate CSV shape, top-100 quality, and repeat-run determinism.","textChars":64,"textLines":1,"bbox":[360,364,230,22]}
+{"kind":"shape","id":"sh/qh0fepkz","slide":6,"name":"s6-step6-panel","bbox":[634,302,262,98]}
+{"kind":"shape","id":"sh/j2t83itg","slide":6,"name":"s6-step6-accent","bbox":[650,316,48,6]}
+{"kind":"textbox","id":"sh/8nqxs72x","slide":6,"name":"s6-step6-title","text":"6. Demo","textPreview":"6. Demo","textChars":7,"textLines":1,"bbox":[650,330,230,28]}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":6,"name":"s6-step6-body","text":"Surface run logs, metrics, and ranked outputs inside Hackathon Arena.","textPreview":"Surface run logs, metrics, and ranked outputs inside Hackathon Arena.","textChars":69,"textLines":1,"bbox":[650,364,230,22]}
+{"kind":"image","id":"im/94fu18jq","slide":6,"name":"Google Shape;90;p18","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/58z25kb6","slide":6,"text":""}
+{"kind":"slide","id":"sl/0z61032l","slide":7,"title":"System Architecture","textShapes":8}
+{"kind":"textbox","id":"sh/oza1gvy9","slide":7,"name":"Google Shape;98;p19","text":"System Architecture","textPreview":"System Architecture","textChars":19,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"textbox","id":"sh/idonyd0z","slide":7,"name":"architecture-summary","text":"Offline, streaming-first architecture: the ranker never needs network access or GPU inference during scoring.","textPreview":"Offline, streaming-first architecture: the ranker never needs network access or GPU inference during scoring.","textChars":109,"textLines":1,"bbox":[50,136,840,40]}
+{"kind":"textbox","id":"sh/byhgn29g","slide":7,"name":"architecture-step-1","text":"Input\ncandidates.jsonl + JD","textPreview":"Input | candidates.jsonl + JD","textChars":27,"textLines":2,"bbox":[58,206,150,86]}
+{"kind":"textbox","id":"sh/0je9cvix","slide":7,"name":"architecture-step-2","text":"Stage 1\nkeyword heap -> top 2,000","textPreview":"Stage 1 | keyword heap -> top 2,000","textChars":33,"textLines":2,"bbox":[236,206,160,86]}
+{"kind":"textbox","id":"sh/t47y1kre","slide":7,"name":"architecture-step-3","text":"Stage 2\ntrap filters + scoring","textPreview":"Stage 2 | trap filters + scoring","textChars":30,"textLines":2,"bbox":[424,206,160,86]}
+{"kind":"textbox","id":"sh/il0rqd4v","slide":7,"name":"architecture-step-4","text":"Output\ntop-100 CSV + reasons","textPreview":"Output | top-100 CSV + reasons","textChars":28,"textLines":2,"bbox":[612,206,160,86]}
+{"kind":"textbox","id":"sh/b6xkf6dc","slide":7,"name":"architecture-step-5","text":"Verification\nvalidator + audit + rerun diff","textPreview":"Verification | validator + audit + rerun diff","textChars":43,"textLines":2,"bbox":[330,332,300,86]}
+{"kind":"textbox","id":"sh/0rqd4vmt","slide":7,"name":"architecture-footer","text":"Core files: run_challenge.py, src/ranker.py, verify_submission_full.py, src/submission_audit.py, app/page.js","textPreview":"Core files: run_challenge.py, src/ranker.py, verify_submission_full.py, src/submission_audit.py, app/page.js","textChars":108,"textLines":1,"bbox":[60,462,810,36]}
+{"kind":"image","id":"im/2p8nqxs7","slide":7,"name":"Google Shape;97;p19","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/0z61032l","slide":7,"text":""}
+{"kind":"slide","id":"sl/fu18jqh0","slide":8,"title":"Results & Performance","textShapes":24}
+{"kind":"textbox","id":"sh/9cvixcze","slide":8,"name":"Google Shape;104;p20","text":"Results & Performance","textPreview":"Results & Performance","textChars":21,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"shape","id":"sh/gr2p8nqx","slide":8,"name":"Google Shape;105;p20","bbox":[39.43,134.23,894.55,335.84]}
+{"kind":"shape","id":"sh/ylc7u54z","slide":8,"name":"s8-m1-panel","bbox":[54,146,200,86]}
+{"kind":"textbox","id":"sh/90je9cvi","slide":8,"name":"s8-m1-label","text":"Scanned","textPreview":"Scanned","textChars":7,"textLines":1,"bbox":[68,158,172,18]}
+{"kind":"textbox","id":"sh/gfmlkjm1","slide":8,"name":"s8-m1-value","text":"100,000","textPreview":"100,000","textChars":7,"textLines":1,"bbox":[68,176,172,38]}
+{"kind":"textbox","id":"sh/a1gvy90j","slide":8,"name":"s8-m1-note","text":"Full challenge pool","textPreview":"Full challenge pool","textChars":19,"textLines":1,"bbox":[68,214,172,8]}
+{"kind":"shape","id":"sh/zidonyd0","slide":8,"name":"s8-m2-panel","bbox":[270,146,200,86]}
+{"kind":"textbox","id":"sh/s36hcrmh","slide":8,"name":"s8-m2-label","text":"Verified pool","textPreview":"Verified pool","textChars":13,"textLines":1,"bbox":[284,158,172,18]}
+{"kind":"textbox","id":"sh/hoza1gvy","slide":8,"name":"s8-m2-value","text":"58,735","textPreview":"58,735","textChars":6,"textLines":1,"bbox":[284,176,172,38]}
+{"kind":"textbox","id":"sh/ap4r65wj","slide":8,"name":"s8-m2-note","text":"Persisted for graph/demo","textPreview":"Persisted for graph/demo","textChars":24,"textLines":1,"bbox":[284,214,172,8]}
+{"kind":"shape","id":"sh/za1gvy90","slide":8,"name":"s8-m3-panel","bbox":[486,146,200,86]}
+{"kind":"textbox","id":"sh/svu9knih","slide":8,"name":"s8-m3-label","text":"Honeypots removed","textPreview":"Honeypots removed","textChars":17,"textLines":1,"bbox":[500,158,172,18]}
+{"kind":"textbox","id":"sh/hgn29gr2","slide":8,"name":"s8-m3-value","text":"780","textPreview":"780","textChars":3,"textLines":1,"bbox":[500,176,172,38]}
+{"kind":"textbox","id":"sh/adsji5sn","slide":8,"name":"s8-m3-note","text":"Latest saved Stage 2 run","textPreview":"Latest saved Stage 2 run","textChars":24,"textLines":1,"bbox":[500,214,172,8]}
+{"kind":"shape","id":"sh/3ylc7u54","slide":8,"name":"s8-m4-panel","bbox":[702,146,200,86]}
+{"kind":"textbox","id":"sh/vu9knih4","slide":8,"name":"s8-m4-label","text":"Consulting removed","textPreview":"Consulting removed","textChars":18,"textLines":1,"bbox":[716,158,172,18]}
+{"kind":"textbox","id":"sh/29gr2p8n","slide":8,"name":"s8-m4-value","text":"50","textPreview":"50","textChars":2,"textLines":1,"bbox":[716,176,172,38]}
+{"kind":"textbox","id":"sh/d0z61032","slide":8,"name":"s8-m4-note","text":"Latest saved Stage 2 run","textPreview":"Latest saved Stage 2 run","textChars":24,"textLines":1,"bbox":[716,214,172,8]}
+{"kind":"textbox","id":"sh/kf6dcbul","slide":8,"name":"s8-section1","text":"Pool quality view","textPreview":"Pool quality view","textChars":17,"textLines":1,"bbox":[58,258,180,20]}
+{"kind":"textbox","id":"sh/v6psfil0","slide":8,"name":"s8-bar1-label","text":"Verified candidates  58,735","textPreview":"Verified candidates  58,735","textChars":27,"textLines":1,"bbox":[58,286,392,18]}
+{"kind":"shape","id":"sh/2lszqtcj","slide":8,"name":"s8-bar1-track","bbox":[58,310,392,14]}
+{"kind":"shape","id":"sh/d8bat47y","slide":8,"name":"s8-bar1-fill","bbox":[58,310,230.24,14]}
+{"kind":"textbox","id":"sh/knih4byh","slide":8,"name":"s8-bar1-note","text":"Graph/search-ready candidates after broad pool filtering","textPreview":"Graph/search-ready candidates after broad pool filtering","textChars":56,"textLines":1,"bbox":[58,328,392,18]}
+{"kind":"textbox","id":"sh/val87ed8","slide":8,"name":"s8-bar2-label","text":"Filtered out  41,271","textPreview":"Filtered out  41,271","textChars":20,"textLines":1,"bbox":[58,356,392,18]}
+{"kind":"shape","id":"sh/6psfil0r","slide":8,"name":"s8-bar2-track","bbox":[58,380,392,14]}
+{"kind":"shape","id":"sh/gn29gr2p","slide":8,"name":"s8-bar2-fill","bbox":[58,380,161.78,14]}
+{"kind":"textbox","id":"sh/58z25kb6","slide":8,"name":"s8-bar2-note","text":"Honeypots + consulting + invalid/noisy profiles removed before demo pool","textPreview":"Honeypots + consulting + invalid/noisy profiles removed before demo pool","textChars":72,"textLines":1,"bbox":[58,398,392,18]}
+{"kind":"textbox","id":"sh/yhgn29gr","slide":8,"name":"s8-section2","text":"Submission confidence view","textPreview":"Submission confidence view","textChars":26,"textLines":1,"bbox":[520,258,240,20]}
+{"kind":"textbox","id":"sh/n29gr2p8","slide":8,"name":"s8-bar3-label","text":"Honeypots excluded  780","textPreview":"Honeypots excluded  780","textChars":23,"textLines":1,"bbox":[520,286,332,18]}
+{"kind":"shape","id":"sh/gbq1oryt","slide":8,"name":"s8-bar3-track","bbox":[520,310,332,14]}
+{"kind":"shape","id":"sh/5wjudg7a","slide":8,"name":"s8-bar3-fill","bbox":[520,310,129.48,14]}
+{"kind":"textbox","id":"sh/y90je9cv","slide":8,"name":"s8-bar3-note","text":"Inside the top-2,000 shortlist pass","textPreview":"Inside the top-2,000 shortlist pass","textChars":35,"textLines":1,"bbox":[520,328,332,18]}
+{"kind":"textbox","id":"sh/nuxc3ylc","slide":8,"name":"s8-bar4-label","text":"Consulting excluded  50","textPreview":"Consulting excluded  50","textChars":23,"textLines":1,"bbox":[520,356,332,18]}
+{"kind":"shape","id":"sh/cbulwval","slide":8,"name":"s8-bar4-track","bbox":[520,380,332,14]}
+{"kind":"shape","id":"sh/5sneloj2","slide":8,"name":"s8-bar4-fill","bbox":[520,380,12,14]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":8,"name":"s8-bar4-note","text":"Verifier target remains 0 honeypots in top-100","textPreview":"Verifier target remains 0 honeypots in top-100","textChars":46,"textLines":1,"bbox":[520,398,332,18]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":8,"name":"s8-foot","text":"Latest saved local stats show 9.32s runtime on CPU-only / offline execution, comfortably inside the 5-minute sandbox.","textPreview":"Latest saved local stats show 9.32s runtime on CPU-only / offline execution, comfortably inside the 5-minute sandbox.","textChars":117,"textLines":1,"bbox":[58,448,844,28]}
+{"kind":"image","id":"im/yhgn29gr","slide":8,"name":"Google Shape;103;p20","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/fu18jqh0","slide":8,"text":""}
+{"kind":"slide","id":"sl/qh0fepkz","slide":9,"title":"Technologies Used","textShapes":9}
+{"kind":"textbox","id":"sh/xobm58z2","slide":9,"name":"Google Shape;111;p21","text":"Technologies Used","textPreview":"Technologies Used","textChars":17,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"shape","id":"sh/qxs72x4n","slide":9,"name":"Google Shape;112;p21","bbox":[39.43,134.23,894.55,335.84]}
+{"kind":"shape","id":"sh/4fu18jqh","slide":9,"name":"s9-card1-panel","bbox":[54,170,410,118]}
+{"kind":"shape","id":"sh/x0nuxc3y","slide":9,"name":"s9-card1-accent","bbox":[70,184,48,6]}
+{"kind":"textbox","id":"sh/m94fu18j","slide":9,"name":"s9-card1-title","text":"Ranking core","textPreview":"Ranking core","textChars":12,"textLines":1,"bbox":[70,198,378,28]}
+{"kind":"textbox","id":"sh/fu18jqh0","slide":9,"name":"s9-card1-body","text":"Python, heapq, JSONL streaming, rule-based scoring, deterministic CSV export.","textPreview":"Python, heapq, JSONL streaming, rule-based scoring, deterministic CSV export.","textChars":77,"textLines":1,"bbox":[70,232,378,42]}
+{"kind":"shape","id":"sh/4r65wjud","slide":9,"name":"s9-card2-panel","bbox":[496,170,410,118]}
+{"kind":"shape","id":"sh/xc3ylc7u","slide":9,"name":"s9-card2-accent","bbox":[512,184,48,6]}
+{"kind":"textbox","id":"sh/x4nap4r6","slide":9,"name":"s9-card2-title","text":"Backend orchestration","textPreview":"Backend orchestration","textChars":21,"textLines":1,"bbox":[512,198,378,28]}
+{"kind":"textbox","id":"sh/8jqh0fep","slide":9,"name":"s9-card2-body","text":"FastAPI for challenge run APIs, live logs, model controls, candidate search, and audit stats.","textPreview":"FastAPI for challenge run APIs, live logs, model controls, candidate search, and audit stats.","textChars":93,"textLines":1,"bbox":[512,232,378,42]}
+{"kind":"shape","id":"sh/fyxobm58","slide":9,"name":"s9-card3-panel","bbox":[54,314,410,118]}
+{"kind":"shape","id":"sh/qd4vmtwr","slide":9,"name":"s9-card3-accent","bbox":[70,328,48,6]}
+{"kind":"textbox","id":"sh/xczed8v6","slide":9,"name":"s9-card3-title","text":"Data + graph layer","textPreview":"Data + graph layer","textChars":18,"textLines":1,"bbox":[70,342,378,28]}
+{"kind":"textbox","id":"sh/8v6psfil","slide":9,"name":"s9-card3-body","text":"SQLite stores candidates/nodes/edges; NetworkX powers small-pool graph traversal and recruiter sandbox views.","textPreview":"SQLite stores candidates/nodes/edges; NetworkX powers small-pool graph traversal and recruiter sandbox views.","textChars":109,"textLines":1,"bbox":[70,376,378,42]}
+{"kind":"shape","id":"sh/fa9w3m94","slide":9,"name":"s9-card4-panel","bbox":[496,314,410,118]}
+{"kind":"shape","id":"sh/qpg3ex0n","slide":9,"name":"s9-card4-accent","bbox":[512,328,48,6]}
+{"kind":"textbox","id":"sh/1gvy90je","slide":9,"name":"s9-card4-title","text":"Demo + reproducibility","textPreview":"Demo + reproducibility","textChars":22,"textLines":1,"bbox":[512,342,378,28]}
+{"kind":"textbox","id":"sh/8z25kb6x","slide":9,"name":"s9-card4-body","text":"Next.js + D3 for Arena/graph UI, Docker for organizer replay, verifier scripts for submission confidence.","textPreview":"Next.js + D3 for Arena/graph UI, Docker for organizer replay, verifier scripts for submission confidence.","textChars":105,"textLines":1,"bbox":[512,376,378,42]}
+{"kind":"image","id":"im/m1cfa9w3","slide":9,"name":"Google Shape;110;p21","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/qh0fepkz","slide":9,"text":""}
+{"kind":"slide","id":"sl/29gr2p8n","slide":10,"title":"Submission Assets","textShapes":9}
+{"kind":"textbox","id":"sh/18jqh0fe","slide":10,"name":"Google Shape;118;p22","text":"Submission Assets","textPreview":"Submission Assets","textChars":17,"textLines":1,"bbox":[50.45,85.31,852.66,48.91]}
+{"kind":"shape","id":"sh/8nqxs72x","slide":10,"name":"Google Shape;119;p22","bbox":[50.45,134.23,836.6,335.84]}
+{"kind":"shape","id":"sh/d4vmtwra","slide":10,"name":"s10-card1-panel","bbox":[54,176,408,112]}
+{"kind":"shape","id":"sh/6dcbulwv","slide":10,"name":"s10-card1-accent","bbox":[70,190,48,6]}
+{"kind":"textbox","id":"sh/vy90je9c","slide":10,"name":"s10-card1-title","text":"Repository","textPreview":"Repository","textChars":10,"textLines":1,"bbox":[70,204,376,28]}
+{"kind":"textbox","id":"sh/o7qpg3ex","slide":10,"name":"s10-card1-body","text":"github.com/rentk/semantic-job-tracker\nSingle repo for ranker, verifier, API, frontend, and challenge artifacts.","textPreview":"github.com/rentk/semantic-job-tracker | Single repo for ranker, verifier, API, frontend, and challenge artifacts.","textChars":111,"textLines":2,"bbox":[70,238,376,36]}
+{"kind":"shape","id":"sh/dsji5sne","slide":10,"name":"s10-card2-panel","bbox":[496,176,408,112]}
+{"kind":"shape","id":"sh/61032lsz","slide":10,"name":"s10-card2-accent","bbox":[512,190,48,6]}
+{"kind":"textbox","id":"sh/vmtwra5g","slide":10,"name":"s10-card2-title","text":"One-command verification","textPreview":"One-command verification","textChars":24,"textLines":1,"bbox":[512,204,376,28]}
+{"kind":"textbox","id":"sh/ovahoza1","slide":10,"name":"s10-card2-body","text":"python verify_submission_full.py --candidates ./data/candidates.jsonl --check-determinism","textPreview":"python verify_submission_full.py --candidates ./data/candidates.jsonl --check-determinism","textChars":89,"textLines":1,"bbox":[512,238,376,36]}
+{"kind":"shape","id":"sh/dg7adsji","slide":10,"name":"s10-card3-panel","bbox":[54,312,408,112]}
+{"kind":"shape","id":"sh/7adsji5s","slide":10,"name":"s10-card3-accent","bbox":[70,326,48,6]}
+{"kind":"textbox","id":"sh/epkzupwb","slide":10,"name":"s10-card3-title","text":"Validation pack","textPreview":"Validation pack","textChars":15,"textLines":1,"bbox":[70,340,376,28]}
+{"kind":"textbox","id":"sh/pg3ex0nu","slide":10,"name":"s10-card3-body","text":"challenge_submission.csv, validate_submission.py, src/submission_audit.py, challenge_stats.json, challenge_run.log","textPreview":"challenge_submission.csv, validate_submission.py, src/submission_audit.py, challenge_stats.json, challenge_run.log","textChars":114,"textLines":1,"bbox":[70,374,376,36]}
+{"kind":"shape","id":"sh/wval87ed","slide":10,"name":"s10-card4-panel","bbox":[496,312,408,112]}
+{"kind":"shape","id":"sh/7mp0bi9s","slide":10,"name":"s10-card4-accent","bbox":[512,326,48,6]}
+{"kind":"textbox","id":"sh/e1w7mp0b","slide":10,"name":"s10-card4-title","text":"Demo story","textPreview":"Demo story","textChars":10,"textLines":1,"bbox":[512,340,376,28]}
+{"kind":"textbox","id":"sh/psfil0rq","slide":10,"name":"s10-card4-body","text":"FastAPI + Next.js Arena shows metrics, logs, ranked outputs, and the recruiter narrative judges can follow live.","textPreview":"FastAPI + Next.js Arena shows metrics, logs, ranked outputs, and the recruiter narrative judges can follow live.","textChars":112,"textLines":1,"bbox":[512,374,376,36]}
+{"kind":"image","id":"im/5wjudg7a","slide":10,"name":"Google Shape;117;p22","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/29gr2p8n","slide":10,"text":""}
+{"kind":"slide","id":"sl/re1w7mp0","slide":11,"title":"Slide 11","textShapes":0}
+{"kind":"image","id":"im/szqtcj6t","slide":11,"name":"Google Shape;124;p23","bbox":[0,0,960,540]}
+{"kind":"notes","id":"nt/re1w7mp0","slide":11,"text":""}
